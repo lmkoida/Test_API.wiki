@@ -1,1 +1,0 @@
-![](https://www.dropbox.com/s/bz5twf8ubssbu9n/5The-one-time-I-wish-hed-roll-into-a-ball-he-refused..-635x846.jpg?dl=0)
