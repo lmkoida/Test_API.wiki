@@ -1,2 +1,1 @@
-hljgiu
-/Users/ilkahenke/Desktop/abcd.png
+![Hallo hier ist ein Bild ](https://user-images.githubusercontent.com/27768892/27517745-a7c9936e-59d1-11e7-9772-4b9f487ca6d1.png)
